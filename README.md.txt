@@ -27,3 +27,4 @@ This project demonstrates how to host a static website using Amazon S3.
 - AWS S3
 - Git
 - GitHub
+Project created by Ankita Raut.
